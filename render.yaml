@@ -49,7 +49,6 @@ services:
     rootDir: wanderwise-planner-main
     buildCommand: npm install && npm run build
     staticPublishPath: ./dist
-    plan: free
     routes:
       # SPA rewrite rule so refreshing routes doesn't 404
       - type: rewrite
