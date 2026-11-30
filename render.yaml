@@ -9,7 +9,7 @@ databases:
     databaseName: travelplanner
     user: postgres
     plan: free
-    region: singapore # or oregon / frankfurt
+    region: singapore
 
 services:
   # 2. Cloud Spring Boot Backend API
@@ -43,8 +43,9 @@ services:
         value: 8080
 
   # 3. Cloud React + Vite Frontend (Global Edge CDN)
-  - type: static
+  - type: web
     name: wanderwise-frontend
+    runtime: static
     rootDir: wanderwise-planner-main
     buildCommand: npm install && npm run build
     staticPublishPath: ./dist
@@ -59,4 +60,4 @@ services:
         fromService:
           type: web
           name: wanderwise-backend
-          property: host
+          envVarKey: RENDER_EXTERNAL_URL
