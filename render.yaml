@@ -21,10 +21,18 @@ services:
     plan: free
     region: singapore
     envVars:
-      - key: SPRING_DATASOURCE_URL
+      - key: DB_HOST
         fromDatabase:
           name: wanderwise-db
-          property: connectionString
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: wanderwise-db
+          property: port
+      - key: DB_NAME
+        fromDatabase:
+          name: wanderwise-db
+          property: database
       - key: SPRING_DATASOURCE_USERNAME
         fromDatabase:
           name: wanderwise-db
@@ -33,14 +41,14 @@ services:
         fromDatabase:
           name: wanderwise-db
           property: password
+      - key: SPRING_DATASOURCE_URL
+        value: jdbc:postgresql://${DB_HOST}:${DB_PORT}/${DB_NAME}
       - key: AI_API_KEY
         sync: false
       - key: GEOAPIFY_API_KEY
         sync: false
       - key: AVIATIONSTACK_API_KEY
         sync: false
-      - key: SERVER_PORT
-        value: 8080
 
   # 3. Cloud React + Vite Frontend (Global Edge CDN)
   - type: web

@@ -22,14 +22,20 @@ public class BackendApplication {
             dbUrl = System.getenv("DATABASE_URL");
         }
         if (dbUrl == null || dbUrl.isEmpty()) {
+            dbUrl = System.getProperty("SPRING_DATASOURCE_URL");
+        }
+        if (dbUrl == null || dbUrl.isEmpty()) {
             dbUrl = System.getProperty("spring.datasource.url");
         }
-        if (dbUrl != null && !dbUrl.startsWith("jdbc:")) {
-            if (dbUrl.startsWith("postgres://")) {
-                dbUrl = "jdbc:postgresql://" + dbUrl.substring("postgres://".length());
-            } else if (dbUrl.startsWith("postgresql://")) {
-                dbUrl = "jdbc:postgresql://" + dbUrl.substring("postgresql://".length());
+        if (dbUrl != null) {
+            if (!dbUrl.startsWith("jdbc:")) {
+                if (dbUrl.startsWith("postgres://")) {
+                    dbUrl = "jdbc:postgresql://" + dbUrl.substring("postgres://".length());
+                } else if (dbUrl.startsWith("postgresql://")) {
+                    dbUrl = "jdbc:postgresql://" + dbUrl.substring("postgresql://".length());
+                }
             }
+            System.setProperty("SPRING_DATASOURCE_URL", dbUrl);
             System.setProperty("spring.datasource.url", dbUrl);
         }
     }
