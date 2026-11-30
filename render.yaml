@@ -7,7 +7,7 @@ databases:
   # 1. Cloud PostgreSQL Database (Managed 24/7)
   - name: wanderwise-db
     databaseName: travelplanner
-    user: postgres
+    user: wanderwise_user
     plan: free
     region: singapore
 
