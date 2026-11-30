@@ -12,7 +12,26 @@ public class BackendApplication {
 
     public static void main(String[] args) {
         loadDotEnv();
+        fixDatabaseUrl();
         SpringApplication.run(BackendApplication.class, args);
+    }
+
+    private static void fixDatabaseUrl() {
+        String dbUrl = System.getenv("SPRING_DATASOURCE_URL");
+        if (dbUrl == null || dbUrl.isEmpty()) {
+            dbUrl = System.getenv("DATABASE_URL");
+        }
+        if (dbUrl == null || dbUrl.isEmpty()) {
+            dbUrl = System.getProperty("spring.datasource.url");
+        }
+        if (dbUrl != null && !dbUrl.startsWith("jdbc:")) {
+            if (dbUrl.startsWith("postgres://")) {
+                dbUrl = "jdbc:postgresql://" + dbUrl.substring("postgres://".length());
+            } else if (dbUrl.startsWith("postgresql://")) {
+                dbUrl = "jdbc:postgresql://" + dbUrl.substring("postgresql://".length());
+            }
+            System.setProperty("spring.datasource.url", dbUrl);
+        }
     }
 
     private static void loadDotEnv() {

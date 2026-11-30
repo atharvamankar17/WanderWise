@@ -6,12 +6,11 @@
 FROM maven:3.9.6-eclipse-temurin-17 AS build
 WORKDIR /app
 
-# Copy pom.xml and download dependencies (cached layer)
+# Copy pom.xml and source code
 COPY pom.xml .
-RUN mvn dependency:go-offline -B
-
-# Copy source code and build executable jar
 COPY src ./src
+
+# Package jar skipping tests
 RUN mvn clean package -DskipTests
 
 # Stage 2: Minimal Production JRE Image
@@ -29,5 +28,5 @@ COPY --from=build /app/target/*.jar app.jar
 ENV PORT=8080
 EXPOSE 8080
 
-# Run with container-aware memory flags
-ENTRYPOINT ["java", "-Dserver.port=${PORT}", "-jar", "app.jar"]
+# Shell-form entrypoint to allow environment variable expansion (${PORT})
+ENTRYPOINT ["sh", "-c", "java -Dserver.port=${PORT:-8080} -jar app.jar"]
