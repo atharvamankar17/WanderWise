@@ -1,0 +1,62 @@
+# ====================================================================
+# Render Blueprint (Infrastructure-as-Code) for WanderWise
+# Deploys Database, Spring Boot Backend, and React Frontend in 1 Click
+# ====================================================================
+
+databases:
+  # 1. Cloud PostgreSQL Database (Managed 24/7)
+  - name: wanderwise-db
+    databaseName: travelplanner
+    user: postgres
+    plan: free
+    region: singapore # or oregon / frankfurt
+
+services:
+  # 2. Cloud Spring Boot Backend API
+  - type: web
+    name: wanderwise-backend
+    runtime: docker
+    dockerContext: ./backend
+    dockerfilePath: ./backend/Dockerfile
+    plan: free
+    region: singapore
+    envVars:
+      - key: SPRING_DATASOURCE_URL
+        fromDatabase:
+          name: wanderwise-db
+          property: connectionString
+      - key: SPRING_DATASOURCE_USERNAME
+        fromDatabase:
+          name: wanderwise-db
+          property: user
+      - key: SPRING_DATASOURCE_PASSWORD
+        fromDatabase:
+          name: wanderwise-db
+          property: password
+      - key: AI_API_KEY
+        sync: false
+      - key: GEOAPIFY_API_KEY
+        sync: false
+      - key: AVIATIONSTACK_API_KEY
+        sync: false
+      - key: SERVER_PORT
+        value: 8080
+
+  # 3. Cloud React + Vite Frontend (Global Edge CDN)
+  - type: static
+    name: wanderwise-frontend
+    rootDir: wanderwise-planner-main
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    plan: free
+    routes:
+      # SPA rewrite rule so refreshing routes doesn't 404
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_BASE_URL
+        fromService:
+          type: web
+          name: wanderwise-backend
+          property: host

@@ -1,0 +1,1887 @@
+[
+  {
+    "trainNumber": "17753",
+    "trainName": "Mumbai - Goa Shatabdi",
+    "source": "BOM",
+    "destination": "GOA",
+    "departureTime": "2024-06-01T13:15",
+    "arrivalTime": "2024-06-01T23:42",
+    "durationMinutes": 627,
+    "price": 1954,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "MON",
+      "SAT",
+      "THU",
+      "FRI",
+      "SUN"
+    ],
+    "availableSeats": 12
+  },
+  {
+    "trainNumber": "17554",
+    "trainName": "Mumbai - Goa Garib Rath",
+    "source": "BOM",
+    "destination": "GOA",
+    "departureTime": "2024-06-04T20:00",
+    "arrivalTime": "2024-06-05T06:42",
+    "durationMinutes": 642,
+    "price": 2224,
+    "classType": "AC",
+    "daysOfOperation": [
+      "SUN",
+      "TUE",
+      "WED",
+      "SAT",
+      "THU"
+    ],
+    "availableSeats": 255
+  },
+  {
+    "trainNumber": "14662",
+    "trainName": "Hyderabad - Bangalore Duronto",
+    "source": "HYD",
+    "destination": "BLR",
+    "departureTime": "2024-06-03T18:15",
+    "arrivalTime": "2024-06-04T06:01",
+    "durationMinutes": 706,
+    "price": 169,
+    "classType": "General",
+    "daysOfOperation": [
+      "MON",
+      "WED",
+      "SUN",
+      "THU",
+      "SAT",
+      "TUE"
+    ],
+    "availableSeats": 151
+  },
+  {
+    "trainNumber": "28293",
+    "trainName": "Pune - Mumbai Garib Rath",
+    "source": "PNQ",
+    "destination": "BOM",
+    "departureTime": "2024-06-12T03:45",
+    "arrivalTime": "2024-06-12T07:18",
+    "durationMinutes": 213,
+    "price": 238,
+    "classType": "General",
+    "daysOfOperation": [
+      "THU",
+      "TUE",
+      "SUN",
+      "FRI",
+      "WED",
+      "SAT"
+    ],
+    "availableSeats": 276
+  },
+  {
+    "trainNumber": "16571",
+    "trainName": "Delhi - Varanasi Vande Bharat",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-15T02:00",
+    "arrivalTime": "2024-06-15T13:54",
+    "durationMinutes": 714,
+    "price": 698,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "SUN",
+      "WED",
+      "TUE",
+      "THU",
+      "SAT",
+      "FRI"
+    ],
+    "availableSeats": 95
+  },
+  {
+    "trainNumber": "23752",
+    "trainName": "Jaipur - Delhi Jan Shatabdi",
+    "source": "JAI",
+    "destination": "DEL",
+    "departureTime": "2024-06-11T16:30",
+    "arrivalTime": "2024-06-11T21:06",
+    "durationMinutes": 276,
+    "price": 247,
+    "classType": "General",
+    "daysOfOperation": [
+      "FRI",
+      "SAT",
+      "MON"
+    ],
+    "availableSeats": 197
+  },
+  {
+    "trainNumber": "27672",
+    "trainName": "Jaipur - Delhi Mail",
+    "source": "JAI",
+    "destination": "DEL",
+    "departureTime": "2024-06-13T02:30",
+    "arrivalTime": "2024-06-13T08:29",
+    "durationMinutes": 359,
+    "price": 1284,
+    "classType": "AC",
+    "daysOfOperation": [
+      "THU",
+      "WED",
+      "SUN",
+      "SAT",
+      "FRI",
+      "MON",
+      "TUE"
+    ],
+    "availableSeats": 55
+  },
+  {
+    "trainNumber": "17510",
+    "trainName": "Goa - Mumbai Express",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-14T19:00",
+    "arrivalTime": "2024-06-15T05:50",
+    "durationMinutes": 650,
+    "price": 1930,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "MON",
+      "SUN",
+      "WED"
+    ],
+    "availableSeats": 205
+  },
+  {
+    "trainNumber": "27834",
+    "trainName": "Goa - Mumbai Jan Shatabdi",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-02T22:15",
+    "arrivalTime": "2024-06-03T09:15",
+    "durationMinutes": 660,
+    "price": 1453,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "MON",
+      "FRI",
+      "TUE",
+      "SUN",
+      "SAT"
+    ],
+    "availableSeats": 267
+  },
+  {
+    "trainNumber": "15491",
+    "trainName": "Hyderabad - Bangalore Express",
+    "source": "HYD",
+    "destination": "BLR",
+    "departureTime": "2024-06-02T17:15",
+    "arrivalTime": "2024-06-03T02:26",
+    "durationMinutes": 551,
+    "price": 2082,
+    "classType": "AC",
+    "daysOfOperation": [
+      "FRI",
+      "MON",
+      "WED",
+      "SAT",
+      "TUE"
+    ],
+    "availableSeats": 108
+  },
+  {
+    "trainNumber": "16986",
+    "trainName": "Bangalore - Chennai Garib Rath",
+    "source": "BLR",
+    "destination": "MAA",
+    "departureTime": "2024-06-09T04:00",
+    "arrivalTime": "2024-06-09T10:40",
+    "durationMinutes": 400,
+    "price": 299,
+    "classType": "General",
+    "daysOfOperation": [
+      "WED",
+      "MON",
+      "FRI",
+      "SUN",
+      "SAT"
+    ],
+    "availableSeats": 160
+  },
+  {
+    "trainNumber": "25344",
+    "trainName": "Mumbai - Pune Express",
+    "source": "BOM",
+    "destination": "PNQ",
+    "departureTime": "2024-06-06T13:45",
+    "arrivalTime": "2024-06-06T16:46",
+    "durationMinutes": 181,
+    "price": 1661,
+    "classType": "AC",
+    "daysOfOperation": [
+      "FRI",
+      "THU",
+      "TUE",
+      "WED",
+      "MON",
+      "SAT",
+      "SUN"
+    ],
+    "availableSeats": 144
+  },
+  {
+    "trainNumber": "11574",
+    "trainName": "Varanasi - Delhi Shatabdi",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-07T18:45",
+    "arrivalTime": "2024-06-08T05:41",
+    "durationMinutes": 656,
+    "price": 846,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "SAT",
+      "THU",
+      "TUE",
+      "FRI",
+      "SUN",
+      "WED",
+      "MON"
+    ],
+    "availableSeats": 191
+  },
+  {
+    "trainNumber": "27510",
+    "trainName": "Bangalore - Chennai Garib Rath",
+    "source": "BLR",
+    "destination": "MAA",
+    "departureTime": "2024-06-07T02:30",
+    "arrivalTime": "2024-06-07T09:13",
+    "durationMinutes": 403,
+    "price": 1975,
+    "classType": "AC",
+    "daysOfOperation": [
+      "FRI",
+      "WED",
+      "THU",
+      "TUE"
+    ],
+    "availableSeats": 249
+  },
+  {
+    "trainNumber": "14533",
+    "trainName": "Hyderabad - Bangalore Garib Rath",
+    "source": "HYD",
+    "destination": "BLR",
+    "departureTime": "2024-06-04T12:15",
+    "arrivalTime": "2024-06-04T22:41",
+    "durationMinutes": 626,
+    "price": 1318,
+    "classType": "AC",
+    "daysOfOperation": [
+      "FRI",
+      "WED",
+      "MON"
+    ],
+    "availableSeats": 77
+  },
+  {
+    "trainNumber": "26733",
+    "trainName": "Hyderabad - Bangalore Mail",
+    "source": "HYD",
+    "destination": "BLR",
+    "departureTime": "2024-06-10T00:00",
+    "arrivalTime": "2024-06-10T11:41",
+    "durationMinutes": 701,
+    "price": 1707,
+    "classType": "AC",
+    "daysOfOperation": [
+      "FRI",
+      "SAT",
+      "TUE",
+      "THU"
+    ],
+    "availableSeats": 199
+  },
+  {
+    "trainNumber": "11837",
+    "trainName": "Varanasi - Delhi Vande Bharat",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-15T16:00",
+    "arrivalTime": "2024-06-16T01:38",
+    "durationMinutes": 578,
+    "price": 1842,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "THU",
+      "WED",
+      "FRI",
+      "TUE"
+    ],
+    "availableSeats": 196
+  },
+  {
+    "trainNumber": "22326",
+    "trainName": "Jaipur - Delhi Vande Bharat",
+    "source": "JAI",
+    "destination": "DEL",
+    "departureTime": "2024-06-15T09:30",
+    "arrivalTime": "2024-06-15T14:51",
+    "durationMinutes": 321,
+    "price": 365,
+    "classType": "General",
+    "daysOfOperation": [
+      "SUN",
+      "MON",
+      "FRI"
+    ],
+    "availableSeats": 179
+  },
+  {
+    "trainNumber": "15942",
+    "trainName": "Goa - Mumbai Shatabdi",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-03T09:45",
+    "arrivalTime": "2024-06-03T18:28",
+    "durationMinutes": 523,
+    "price": 1386,
+    "classType": "AC",
+    "daysOfOperation": [
+      "THU",
+      "MON",
+      "TUE"
+    ],
+    "availableSeats": 109
+  },
+  {
+    "trainNumber": "19718",
+    "trainName": "Varanasi - Delhi Garib Rath",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-09T20:30",
+    "arrivalTime": "2024-06-10T06:09",
+    "durationMinutes": 579,
+    "price": 1200,
+    "classType": "AC",
+    "daysOfOperation": [
+      "WED",
+      "MON",
+      "TUE",
+      "SAT"
+    ],
+    "availableSeats": 58
+  },
+  {
+    "trainNumber": "24372",
+    "trainName": "Mumbai - Goa Garib Rath",
+    "source": "BOM",
+    "destination": "GOA",
+    "departureTime": "2024-06-11T13:45",
+    "arrivalTime": "2024-06-11T23:36",
+    "durationMinutes": 591,
+    "price": 659,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "SAT",
+      "WED",
+      "SUN",
+      "THU",
+      "MON",
+      "TUE"
+    ],
+    "availableSeats": 55
+  },
+  {
+    "trainNumber": "17063",
+    "trainName": "Delhi - Jaipur Duronto",
+    "source": "DEL",
+    "destination": "JAI",
+    "departureTime": "2024-06-02T12:00",
+    "arrivalTime": "2024-06-02T17:10",
+    "durationMinutes": 310,
+    "price": 1154,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "THU",
+      "SUN",
+      "TUE"
+    ],
+    "availableSeats": 220
+  },
+  {
+    "trainNumber": "12292",
+    "trainName": "Delhi - Varanasi Vande Bharat",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-15T01:30",
+    "arrivalTime": "2024-06-15T14:43",
+    "durationMinutes": 793,
+    "price": 766,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "TUE",
+      "MON",
+      "SUN"
+    ],
+    "availableSeats": 284
+  },
+  {
+    "trainNumber": "15949",
+    "trainName": "Mumbai - Goa Vande Bharat",
+    "source": "BOM",
+    "destination": "GOA",
+    "departureTime": "2024-06-01T13:15",
+    "arrivalTime": "2024-06-02T00:36",
+    "durationMinutes": 681,
+    "price": 1527,
+    "classType": "AC",
+    "daysOfOperation": [
+      "SAT",
+      "TUE",
+      "FRI"
+    ],
+    "availableSeats": 140
+  },
+  {
+    "trainNumber": "27395",
+    "trainName": "Varanasi - Delhi Duronto",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-01T06:00",
+    "arrivalTime": "2024-06-01T18:36",
+    "durationMinutes": 756,
+    "price": 1181,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "SUN",
+      "FRI",
+      "SAT",
+      "WED"
+    ],
+    "availableSeats": 204
+  },
+  {
+    "trainNumber": "25719",
+    "trainName": "Delhi - Jaipur Vande Bharat",
+    "source": "DEL",
+    "destination": "JAI",
+    "departureTime": "2024-06-02T16:00",
+    "arrivalTime": "2024-06-02T21:47",
+    "durationMinutes": 347,
+    "price": 232,
+    "classType": "General",
+    "daysOfOperation": [
+      "WED",
+      "MON",
+      "SAT"
+    ],
+    "availableSeats": 184
+  },
+  {
+    "trainNumber": "15004",
+    "trainName": "Varanasi - Delhi Jan Shatabdi",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-01T01:30",
+    "arrivalTime": "2024-06-01T09:38",
+    "durationMinutes": 488,
+    "price": 2029,
+    "classType": "AC",
+    "daysOfOperation": [
+      "MON",
+      "WED",
+      "FRI",
+      "THU",
+      "SAT",
+      "TUE"
+    ],
+    "availableSeats": 60
+  },
+  {
+    "trainNumber": "17999",
+    "trainName": "Mumbai - Pune Express",
+    "source": "BOM",
+    "destination": "PNQ",
+    "departureTime": "2024-06-13T14:15",
+    "arrivalTime": "2024-06-13T17:32",
+    "durationMinutes": 197,
+    "price": 404,
+    "classType": "General",
+    "daysOfOperation": [
+      "FRI",
+      "SAT",
+      "THU",
+      "SUN",
+      "TUE",
+      "WED",
+      "MON"
+    ],
+    "availableSeats": 3
+  },
+  {
+    "trainNumber": "17511",
+    "trainName": "Mumbai - Goa Vande Bharat",
+    "source": "BOM",
+    "destination": "GOA",
+    "departureTime": "2024-06-08T18:00",
+    "arrivalTime": "2024-06-09T02:39",
+    "durationMinutes": 519,
+    "price": 1540,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "MON",
+      "SAT",
+      "FRI"
+    ],
+    "availableSeats": 47
+  },
+  {
+    "trainNumber": "16997",
+    "trainName": "Goa - Mumbai Express",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-01T13:30",
+    "arrivalTime": "2024-06-01T22:32",
+    "durationMinutes": 542,
+    "price": 2453,
+    "classType": "AC",
+    "daysOfOperation": [
+      "FRI",
+      "WED",
+      "TUE",
+      "SUN",
+      "SAT",
+      "MON",
+      "THU"
+    ],
+    "availableSeats": 20
+  },
+  {
+    "trainNumber": "13543",
+    "trainName": "Delhi - Varanasi Duronto",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-10T17:00",
+    "arrivalTime": "2024-06-11T05:16",
+    "durationMinutes": 736,
+    "price": 379,
+    "classType": "General",
+    "daysOfOperation": [
+      "SAT",
+      "TUE",
+      "WED",
+      "THU",
+      "SUN",
+      "MON"
+    ],
+    "availableSeats": 145
+  },
+  {
+    "trainNumber": "26342",
+    "trainName": "Varanasi - Delhi Express",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-01T21:30",
+    "arrivalTime": "2024-06-02T10:14",
+    "durationMinutes": 764,
+    "price": 280,
+    "classType": "General",
+    "daysOfOperation": [
+      "TUE",
+      "FRI",
+      "SAT",
+      "MON",
+      "SUN",
+      "WED",
+      "THU"
+    ],
+    "availableSeats": 141
+  },
+  {
+    "trainNumber": "16726",
+    "trainName": "Varanasi - Delhi Jan Shatabdi",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-13T01:15",
+    "arrivalTime": "2024-06-13T12:22",
+    "durationMinutes": 667,
+    "price": 1118,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "MON",
+      "FRI",
+      "SUN",
+      "TUE",
+      "THU"
+    ],
+    "availableSeats": 61
+  },
+  {
+    "trainNumber": "12483",
+    "trainName": "Delhi - Jaipur Duronto",
+    "source": "DEL",
+    "destination": "JAI",
+    "departureTime": "2024-06-10T11:00",
+    "arrivalTime": "2024-06-10T15:38",
+    "durationMinutes": 278,
+    "price": 845,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "TUE",
+      "FRI",
+      "MON"
+    ],
+    "availableSeats": 285
+  },
+  {
+    "trainNumber": "15164",
+    "trainName": "Varanasi - Delhi Jan Shatabdi",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-13T21:30",
+    "arrivalTime": "2024-06-14T11:51",
+    "durationMinutes": 861,
+    "price": 399,
+    "classType": "General",
+    "daysOfOperation": [
+      "FRI",
+      "THU",
+      "SUN"
+    ],
+    "availableSeats": 205
+  },
+  {
+    "trainNumber": "14267",
+    "trainName": "Pune - Mumbai Shatabdi",
+    "source": "PNQ",
+    "destination": "BOM",
+    "departureTime": "2024-06-12T23:00",
+    "arrivalTime": "2024-06-13T02:37",
+    "durationMinutes": 217,
+    "price": 659,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "WED",
+      "FRI",
+      "SUN",
+      "SAT",
+      "THU",
+      "MON"
+    ],
+    "availableSeats": 39
+  },
+  {
+    "trainNumber": "27463",
+    "trainName": "Mumbai - Pune Duronto",
+    "source": "BOM",
+    "destination": "PNQ",
+    "departureTime": "2024-06-10T02:30",
+    "arrivalTime": "2024-06-10T06:03",
+    "durationMinutes": 213,
+    "price": 1331,
+    "classType": "AC",
+    "daysOfOperation": [
+      "WED",
+      "TUE",
+      "MON"
+    ],
+    "availableSeats": 53
+  },
+  {
+    "trainNumber": "17563",
+    "trainName": "Delhi - Varanasi Express",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-07T14:30",
+    "arrivalTime": "2024-06-08T00:51",
+    "durationMinutes": 621,
+    "price": 300,
+    "classType": "General",
+    "daysOfOperation": [
+      "MON",
+      "THU",
+      "TUE",
+      "SAT",
+      "FRI",
+      "WED",
+      "SUN"
+    ],
+    "availableSeats": 205
+  },
+  {
+    "trainNumber": "15171",
+    "trainName": "Hyderabad - Bangalore Duronto",
+    "source": "HYD",
+    "destination": "BLR",
+    "departureTime": "2024-06-08T19:45",
+    "arrivalTime": "2024-06-09T05:00",
+    "durationMinutes": 555,
+    "price": 363,
+    "classType": "General",
+    "daysOfOperation": [
+      "SUN",
+      "SAT",
+      "TUE",
+      "THU"
+    ],
+    "availableSeats": 237
+  },
+  {
+    "trainNumber": "24746",
+    "trainName": "Pune - Mumbai Mail",
+    "source": "PNQ",
+    "destination": "BOM",
+    "departureTime": "2024-06-15T03:45",
+    "arrivalTime": "2024-06-15T07:29",
+    "durationMinutes": 224,
+    "price": 308,
+    "classType": "General",
+    "daysOfOperation": [
+      "SUN",
+      "SAT",
+      "TUE",
+      "FRI",
+      "THU",
+      "WED"
+    ],
+    "availableSeats": 61
+  },
+  {
+    "trainNumber": "26799",
+    "trainName": "Varanasi - Delhi Vande Bharat",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-07T21:00",
+    "arrivalTime": "2024-06-08T05:07",
+    "durationMinutes": 487,
+    "price": 1468,
+    "classType": "AC",
+    "daysOfOperation": [
+      "WED",
+      "TUE",
+      "THU"
+    ],
+    "availableSeats": 24
+  },
+  {
+    "trainNumber": "12161",
+    "trainName": "Hyderabad - Bangalore Duronto",
+    "source": "HYD",
+    "destination": "BLR",
+    "departureTime": "2024-06-03T06:45",
+    "arrivalTime": "2024-06-03T18:00",
+    "durationMinutes": 675,
+    "price": 229,
+    "classType": "General",
+    "daysOfOperation": [
+      "SUN",
+      "TUE",
+      "MON",
+      "WED",
+      "SAT"
+    ],
+    "availableSeats": 125
+  },
+  {
+    "trainNumber": "25358",
+    "trainName": "Mumbai - Pune Garib Rath",
+    "source": "BOM",
+    "destination": "PNQ",
+    "departureTime": "2024-06-03T14:15",
+    "arrivalTime": "2024-06-03T18:13",
+    "durationMinutes": 238,
+    "price": 337,
+    "classType": "General",
+    "daysOfOperation": [
+      "SUN",
+      "THU",
+      "TUE",
+      "SAT",
+      "FRI"
+    ],
+    "availableSeats": 261
+  },
+  {
+    "trainNumber": "12612",
+    "trainName": "Delhi - Varanasi Jan Shatabdi",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-11T14:00",
+    "arrivalTime": "2024-06-11T23:01",
+    "durationMinutes": 541,
+    "price": 1338,
+    "classType": "AC",
+    "daysOfOperation": [
+      "WED",
+      "SAT",
+      "THU",
+      "FRI",
+      "TUE"
+    ],
+    "availableSeats": 150
+  },
+  {
+    "trainNumber": "13011",
+    "trainName": "Bangalore - Chennai Express",
+    "source": "BLR",
+    "destination": "MAA",
+    "departureTime": "2024-06-04T20:00",
+    "arrivalTime": "2024-06-05T01:08",
+    "durationMinutes": 308,
+    "price": 1957,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "SAT",
+      "FRI",
+      "TUE"
+    ],
+    "availableSeats": 35
+  },
+  {
+    "trainNumber": "21621",
+    "trainName": "Delhi - Varanasi Shatabdi",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-13T10:30",
+    "arrivalTime": "2024-06-14T00:57",
+    "durationMinutes": 867,
+    "price": 306,
+    "classType": "General",
+    "daysOfOperation": [
+      "TUE",
+      "MON",
+      "SUN",
+      "SAT"
+    ],
+    "availableSeats": 293
+  },
+  {
+    "trainNumber": "12758",
+    "trainName": "Delhi - Varanasi Mail",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-09T04:00",
+    "arrivalTime": "2024-06-09T18:14",
+    "durationMinutes": 854,
+    "price": 2305,
+    "classType": "AC",
+    "daysOfOperation": [
+      "MON",
+      "FRI",
+      "SUN",
+      "THU",
+      "TUE",
+      "SAT",
+      "WED"
+    ],
+    "availableSeats": 279
+  },
+  {
+    "trainNumber": "12431",
+    "trainName": "Bangalore - Chennai Garib Rath",
+    "source": "BLR",
+    "destination": "MAA",
+    "departureTime": "2024-06-15T14:15",
+    "arrivalTime": "2024-06-15T20:41",
+    "durationMinutes": 386,
+    "price": 407,
+    "classType": "General",
+    "daysOfOperation": [
+      "THU",
+      "SAT",
+      "TUE",
+      "MON",
+      "WED"
+    ],
+    "availableSeats": 74
+  },
+  {
+    "trainNumber": "18548",
+    "trainName": "Jaipur - Delhi Vande Bharat",
+    "source": "JAI",
+    "destination": "DEL",
+    "departureTime": "2024-06-15T11:30",
+    "arrivalTime": "2024-06-15T17:25",
+    "durationMinutes": 355,
+    "price": 318,
+    "classType": "General",
+    "daysOfOperation": [
+      "SAT",
+      "WED",
+      "SUN",
+      "THU"
+    ],
+    "availableSeats": 263
+  },
+  {
+    "trainNumber": "17286",
+    "trainName": "Delhi - Varanasi Mail",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-15T20:15",
+    "arrivalTime": "2024-06-16T04:47",
+    "durationMinutes": 512,
+    "price": 240,
+    "classType": "General",
+    "daysOfOperation": [
+      "TUE",
+      "SAT",
+      "WED"
+    ],
+    "availableSeats": 255
+  },
+  {
+    "trainNumber": "14036",
+    "trainName": "Chennai - Bangalore Vande Bharat",
+    "source": "MAA",
+    "destination": "BLR",
+    "departureTime": "2024-06-07T14:30",
+    "arrivalTime": "2024-06-07T20:41",
+    "durationMinutes": 371,
+    "price": 622,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "FRI",
+      "WED",
+      "SAT",
+      "SUN",
+      "MON",
+      "TUE"
+    ],
+    "availableSeats": 227
+  },
+  {
+    "trainNumber": "16561",
+    "trainName": "Bangalore - Chennai Jan Shatabdi",
+    "source": "BLR",
+    "destination": "MAA",
+    "departureTime": "2024-06-13T10:00",
+    "arrivalTime": "2024-06-13T16:56",
+    "durationMinutes": 416,
+    "price": 1784,
+    "classType": "AC",
+    "daysOfOperation": [
+      "MON",
+      "SUN",
+      "TUE",
+      "FRI",
+      "SAT",
+      "THU",
+      "WED"
+    ],
+    "availableSeats": 190
+  },
+  {
+    "trainNumber": "28257",
+    "trainName": "Delhi - Jaipur Shatabdi",
+    "source": "DEL",
+    "destination": "JAI",
+    "departureTime": "2024-06-05T02:00",
+    "arrivalTime": "2024-06-05T08:00",
+    "durationMinutes": 360,
+    "price": 800,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "TUE",
+      "SUN",
+      "SAT",
+      "THU",
+      "FRI",
+      "MON"
+    ],
+    "availableSeats": 180
+  },
+  {
+    "trainNumber": "28208",
+    "trainName": "Hyderabad - Bangalore Shatabdi",
+    "source": "HYD",
+    "destination": "BLR",
+    "departureTime": "2024-06-05T19:15",
+    "arrivalTime": "2024-06-06T06:25",
+    "durationMinutes": 670,
+    "price": 802,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "SAT",
+      "SUN",
+      "TUE",
+      "FRI",
+      "MON"
+    ],
+    "availableSeats": 13
+  },
+  {
+    "trainNumber": "21383",
+    "trainName": "Chennai - Bangalore Shatabdi",
+    "source": "MAA",
+    "destination": "BLR",
+    "departureTime": "2024-06-10T00:45",
+    "arrivalTime": "2024-06-10T05:48",
+    "durationMinutes": 303,
+    "price": 320,
+    "classType": "General",
+    "daysOfOperation": [
+      "SAT",
+      "THU",
+      "FRI",
+      "MON"
+    ],
+    "availableSeats": 93
+  },
+  {
+    "trainNumber": "27917",
+    "trainName": "Pune - Mumbai Express",
+    "source": "PNQ",
+    "destination": "BOM",
+    "departureTime": "2024-06-02T01:00",
+    "arrivalTime": "2024-06-02T04:33",
+    "durationMinutes": 213,
+    "price": 333,
+    "classType": "General",
+    "daysOfOperation": [
+      "SAT",
+      "TUE",
+      "WED",
+      "SUN",
+      "MON",
+      "THU"
+    ],
+    "availableSeats": 1
+  },
+  {
+    "trainNumber": "29919",
+    "trainName": "Hyderabad - Bangalore Duronto",
+    "source": "HYD",
+    "destination": "BLR",
+    "departureTime": "2024-06-13T16:15",
+    "arrivalTime": "2024-06-14T03:55",
+    "durationMinutes": 700,
+    "price": 1616,
+    "classType": "AC",
+    "daysOfOperation": [
+      "WED",
+      "TUE",
+      "SAT",
+      "SUN",
+      "THU",
+      "FRI"
+    ],
+    "availableSeats": 12
+  },
+  {
+    "trainNumber": "24653",
+    "trainName": "Bangalore - Chennai Garib Rath",
+    "source": "BLR",
+    "destination": "MAA",
+    "departureTime": "2024-06-08T06:00",
+    "arrivalTime": "2024-06-08T11:58",
+    "durationMinutes": 358,
+    "price": 224,
+    "classType": "General",
+    "daysOfOperation": [
+      "THU",
+      "WED",
+      "TUE",
+      "SAT",
+      "FRI"
+    ],
+    "availableSeats": 197
+  },
+  {
+    "trainNumber": "18974",
+    "trainName": "Goa - Mumbai Mail",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-11T23:15",
+    "arrivalTime": "2024-06-12T07:48",
+    "durationMinutes": 513,
+    "price": 305,
+    "classType": "General",
+    "daysOfOperation": [
+      "TUE",
+      "SUN",
+      "FRI",
+      "WED"
+    ],
+    "availableSeats": 258
+  },
+  {
+    "trainNumber": "16466",
+    "trainName": "Hyderabad - Bangalore Garib Rath",
+    "source": "HYD",
+    "destination": "BLR",
+    "departureTime": "2024-06-01T16:15",
+    "arrivalTime": "2024-06-02T04:03",
+    "durationMinutes": 708,
+    "price": 1760,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "SUN",
+      "THU",
+      "TUE"
+    ],
+    "availableSeats": 62
+  },
+  {
+    "trainNumber": "16590",
+    "trainName": "Mumbai - Pune Duronto",
+    "source": "BOM",
+    "destination": "PNQ",
+    "departureTime": "2024-06-13T20:00",
+    "arrivalTime": "2024-06-13T23:59",
+    "durationMinutes": 239,
+    "price": 615,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "THU",
+      "SAT",
+      "MON",
+      "FRI",
+      "TUE"
+    ],
+    "availableSeats": 228
+  },
+  {
+    "trainNumber": "19607",
+    "trainName": "Goa - Mumbai Express",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-01T11:30",
+    "arrivalTime": "2024-06-01T20:11",
+    "durationMinutes": 521,
+    "price": 2144,
+    "classType": "AC",
+    "daysOfOperation": [
+      "SAT",
+      "TUE",
+      "SUN",
+      "MON"
+    ],
+    "availableSeats": 71
+  },
+  {
+    "trainNumber": "17403",
+    "trainName": "Varanasi - Delhi Express",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-07T23:15",
+    "arrivalTime": "2024-06-08T13:31",
+    "durationMinutes": 856,
+    "price": 308,
+    "classType": "General",
+    "daysOfOperation": [
+      "THU",
+      "SUN",
+      "WED",
+      "FRI",
+      "SAT",
+      "MON"
+    ],
+    "availableSeats": 109
+  },
+  {
+    "trainNumber": "22240",
+    "trainName": "Mumbai - Pune Express",
+    "source": "BOM",
+    "destination": "PNQ",
+    "departureTime": "2024-06-11T15:00",
+    "arrivalTime": "2024-06-11T18:56",
+    "durationMinutes": 236,
+    "price": 2381,
+    "classType": "AC",
+    "daysOfOperation": [
+      "TUE",
+      "WED",
+      "THU",
+      "SAT",
+      "SUN"
+    ],
+    "availableSeats": 106
+  },
+  {
+    "trainNumber": "28583",
+    "trainName": "Chennai - Bangalore Mail",
+    "source": "MAA",
+    "destination": "BLR",
+    "departureTime": "2024-06-05T05:30",
+    "arrivalTime": "2024-06-05T12:12",
+    "durationMinutes": 402,
+    "price": 391,
+    "classType": "General",
+    "daysOfOperation": [
+      "SUN",
+      "FRI",
+      "TUE",
+      "THU",
+      "SAT"
+    ],
+    "availableSeats": 196
+  },
+  {
+    "trainNumber": "25989",
+    "trainName": "Mumbai - Goa Vande Bharat",
+    "source": "BOM",
+    "destination": "GOA",
+    "departureTime": "2024-06-09T06:15",
+    "arrivalTime": "2024-06-09T18:06",
+    "durationMinutes": 711,
+    "price": 303,
+    "classType": "General",
+    "daysOfOperation": [
+      "FRI",
+      "THU",
+      "MON",
+      "SAT",
+      "SUN",
+      "TUE",
+      "WED"
+    ],
+    "availableSeats": 102
+  },
+  {
+    "trainNumber": "14820",
+    "trainName": "Varanasi - Delhi Jan Shatabdi",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-14T03:00",
+    "arrivalTime": "2024-06-14T15:41",
+    "durationMinutes": 761,
+    "price": 2242,
+    "classType": "AC",
+    "daysOfOperation": [
+      "SAT",
+      "THU",
+      "TUE",
+      "WED",
+      "SUN",
+      "MON",
+      "FRI"
+    ],
+    "availableSeats": 256
+  },
+  {
+    "trainNumber": "14473",
+    "trainName": "Jaipur - Delhi Shatabdi",
+    "source": "JAI",
+    "destination": "DEL",
+    "departureTime": "2024-06-12T20:00",
+    "arrivalTime": "2024-06-13T01:16",
+    "durationMinutes": 316,
+    "price": 155,
+    "classType": "General",
+    "daysOfOperation": [
+      "WED",
+      "TUE",
+      "FRI",
+      "THU",
+      "SAT"
+    ],
+    "availableSeats": 280
+  },
+  {
+    "trainNumber": "16296",
+    "trainName": "Mumbai - Goa Vande Bharat",
+    "source": "BOM",
+    "destination": "GOA",
+    "departureTime": "2024-06-09T03:15",
+    "arrivalTime": "2024-06-09T12:13",
+    "durationMinutes": 538,
+    "price": 307,
+    "classType": "General",
+    "daysOfOperation": [
+      "SUN",
+      "SAT",
+      "THU"
+    ],
+    "availableSeats": 266
+  },
+  {
+    "trainNumber": "20355",
+    "trainName": "Bangalore - Hyderabad Mail",
+    "source": "BLR",
+    "destination": "HYD",
+    "departureTime": "2024-06-10T03:00",
+    "arrivalTime": "2024-06-10T13:35",
+    "durationMinutes": 635,
+    "price": 252,
+    "classType": "General",
+    "daysOfOperation": [
+      "FRI",
+      "WED",
+      "THU"
+    ],
+    "availableSeats": 119
+  },
+  {
+    "trainNumber": "12326",
+    "trainName": "Bangalore - Hyderabad Duronto",
+    "source": "BLR",
+    "destination": "HYD",
+    "departureTime": "2024-06-05T13:30",
+    "arrivalTime": "2024-06-05T23:08",
+    "durationMinutes": 578,
+    "price": 1406,
+    "classType": "AC",
+    "daysOfOperation": [
+      "FRI",
+      "SUN",
+      "MON",
+      "THU",
+      "WED",
+      "SAT",
+      "TUE"
+    ],
+    "availableSeats": 18
+  },
+  {
+    "trainNumber": "21717",
+    "trainName": "Bangalore - Chennai Express",
+    "source": "BLR",
+    "destination": "MAA",
+    "departureTime": "2024-06-14T03:00",
+    "arrivalTime": "2024-06-14T09:33",
+    "durationMinutes": 393,
+    "price": 235,
+    "classType": "General",
+    "daysOfOperation": [
+      "TUE",
+      "SUN",
+      "SAT",
+      "WED",
+      "MON",
+      "THU"
+    ],
+    "availableSeats": 110
+  },
+  {
+    "trainNumber": "22440",
+    "trainName": "Goa - Mumbai Vande Bharat",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-10T23:15",
+    "arrivalTime": "2024-06-11T07:49",
+    "durationMinutes": 514,
+    "price": 272,
+    "classType": "General",
+    "daysOfOperation": [
+      "THU",
+      "TUE",
+      "MON",
+      "SUN",
+      "WED",
+      "FRI",
+      "SAT"
+    ],
+    "availableSeats": 282
+  },
+  {
+    "trainNumber": "28626",
+    "trainName": "Mumbai - Pune Express",
+    "source": "BOM",
+    "destination": "PNQ",
+    "departureTime": "2024-06-05T03:30",
+    "arrivalTime": "2024-06-05T06:33",
+    "durationMinutes": 183,
+    "price": 227,
+    "classType": "General",
+    "daysOfOperation": [
+      "THU",
+      "TUE",
+      "SUN"
+    ],
+    "availableSeats": 109
+  },
+  {
+    "trainNumber": "21775",
+    "trainName": "Mumbai - Pune Shatabdi",
+    "source": "BOM",
+    "destination": "PNQ",
+    "departureTime": "2024-06-10T07:45",
+    "arrivalTime": "2024-06-10T11:25",
+    "durationMinutes": 220,
+    "price": 559,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "MON",
+      "TUE",
+      "SAT",
+      "SUN",
+      "THU",
+      "WED"
+    ],
+    "availableSeats": 48
+  },
+  {
+    "trainNumber": "28004",
+    "trainName": "Bangalore - Hyderabad Jan Shatabdi",
+    "source": "BLR",
+    "destination": "HYD",
+    "departureTime": "2024-06-01T19:15",
+    "arrivalTime": "2024-06-02T05:38",
+    "durationMinutes": 623,
+    "price": 1205,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "FRI",
+      "MON",
+      "THU",
+      "WED"
+    ],
+    "availableSeats": 200
+  },
+  {
+    "trainNumber": "25101",
+    "trainName": "Delhi - Varanasi Vande Bharat",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-12T05:15",
+    "arrivalTime": "2024-06-12T14:20",
+    "durationMinutes": 545,
+    "price": 1808,
+    "classType": "AC",
+    "daysOfOperation": [
+      "FRI",
+      "THU",
+      "SAT",
+      "MON",
+      "WED"
+    ],
+    "availableSeats": 102
+  },
+  {
+    "trainNumber": "27186",
+    "trainName": "Goa - Mumbai Jan Shatabdi",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-06T23:30",
+    "arrivalTime": "2024-06-07T08:25",
+    "durationMinutes": 535,
+    "price": 300,
+    "classType": "General",
+    "daysOfOperation": [
+      "WED",
+      "SUN",
+      "MON",
+      "TUE",
+      "SAT"
+    ],
+    "availableSeats": 253
+  },
+  {
+    "trainNumber": "17637",
+    "trainName": "Bangalore - Chennai Vande Bharat",
+    "source": "BLR",
+    "destination": "MAA",
+    "departureTime": "2024-06-02T07:00",
+    "arrivalTime": "2024-06-02T13:27",
+    "durationMinutes": 387,
+    "price": 2110,
+    "classType": "AC",
+    "daysOfOperation": [
+      "TUE",
+      "SAT",
+      "THU",
+      "MON"
+    ],
+    "availableSeats": 265
+  },
+  {
+    "trainNumber": "11022",
+    "trainName": "Bangalore - Hyderabad Mail",
+    "source": "BLR",
+    "destination": "HYD",
+    "departureTime": "2024-06-09T03:15",
+    "arrivalTime": "2024-06-09T12:23",
+    "durationMinutes": 548,
+    "price": 2192,
+    "classType": "AC",
+    "daysOfOperation": [
+      "WED",
+      "SAT",
+      "TUE"
+    ],
+    "availableSeats": 246
+  },
+  {
+    "trainNumber": "11120",
+    "trainName": "Varanasi - Delhi Duronto",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-03T22:00",
+    "arrivalTime": "2024-06-04T09:44",
+    "durationMinutes": 704,
+    "price": 1245,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "WED",
+      "MON",
+      "SUN",
+      "TUE",
+      "FRI",
+      "SAT",
+      "THU"
+    ],
+    "availableSeats": 44
+  },
+  {
+    "trainNumber": "14468",
+    "trainName": "Mumbai - Goa Vande Bharat",
+    "source": "BOM",
+    "destination": "GOA",
+    "departureTime": "2024-06-11T22:00",
+    "arrivalTime": "2024-06-12T09:09",
+    "durationMinutes": 669,
+    "price": 1428,
+    "classType": "AC",
+    "daysOfOperation": [
+      "MON",
+      "THU",
+      "TUE"
+    ],
+    "availableSeats": 121
+  },
+  {
+    "trainNumber": "27437",
+    "trainName": "Mumbai - Goa Duronto",
+    "source": "BOM",
+    "destination": "GOA",
+    "departureTime": "2024-06-07T16:30",
+    "arrivalTime": "2024-06-08T02:20",
+    "durationMinutes": 590,
+    "price": 645,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "SAT",
+      "MON",
+      "THU",
+      "SUN"
+    ],
+    "availableSeats": 200
+  },
+  {
+    "trainNumber": "26820",
+    "trainName": "Bangalore - Chennai Vande Bharat",
+    "source": "BLR",
+    "destination": "MAA",
+    "departureTime": "2024-06-12T03:15",
+    "arrivalTime": "2024-06-12T09:48",
+    "durationMinutes": 393,
+    "price": 267,
+    "classType": "General",
+    "daysOfOperation": [
+      "THU",
+      "FRI",
+      "SAT",
+      "MON",
+      "SUN",
+      "WED"
+    ],
+    "availableSeats": 201
+  },
+  {
+    "trainNumber": "22558",
+    "trainName": "Delhi - Varanasi Duronto",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-09T23:15",
+    "arrivalTime": "2024-06-10T09:32",
+    "durationMinutes": 617,
+    "price": 537,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "FRI",
+      "SAT",
+      "TUE",
+      "MON",
+      "THU"
+    ],
+    "availableSeats": 247
+  },
+  {
+    "trainNumber": "21137",
+    "trainName": "Jaipur - Delhi Duronto",
+    "source": "JAI",
+    "destination": "DEL",
+    "departureTime": "2024-06-14T05:30",
+    "arrivalTime": "2024-06-14T10:49",
+    "durationMinutes": 319,
+    "price": 878,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "TUE",
+      "THU",
+      "MON",
+      "SUN"
+    ],
+    "availableSeats": 1
+  },
+  {
+    "trainNumber": "21790",
+    "trainName": "Hyderabad - Bangalore Mail",
+    "source": "HYD",
+    "destination": "BLR",
+    "departureTime": "2024-06-09T06:45",
+    "arrivalTime": "2024-06-09T17:24",
+    "durationMinutes": 639,
+    "price": 1297,
+    "classType": "AC",
+    "daysOfOperation": [
+      "MON",
+      "WED",
+      "SUN",
+      "TUE",
+      "FRI",
+      "SAT",
+      "THU"
+    ],
+    "availableSeats": 96
+  },
+  {
+    "trainNumber": "16656",
+    "trainName": "Goa - Mumbai Duronto",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-11T00:45",
+    "arrivalTime": "2024-06-11T10:58",
+    "durationMinutes": 613,
+    "price": 181,
+    "classType": "General",
+    "daysOfOperation": [
+      "FRI",
+      "SUN",
+      "MON",
+      "THU",
+      "TUE",
+      "SAT"
+    ],
+    "availableSeats": 156
+  },
+  {
+    "trainNumber": "19939",
+    "trainName": "Delhi - Jaipur Garib Rath",
+    "source": "DEL",
+    "destination": "JAI",
+    "departureTime": "2024-06-05T04:30",
+    "arrivalTime": "2024-06-05T10:18",
+    "durationMinutes": 348,
+    "price": 330,
+    "classType": "General",
+    "daysOfOperation": [
+      "MON",
+      "SUN",
+      "SAT",
+      "THU"
+    ],
+    "availableSeats": 93
+  },
+  {
+    "trainNumber": "18993",
+    "trainName": "Mumbai - Goa Mail",
+    "source": "BOM",
+    "destination": "GOA",
+    "departureTime": "2024-06-06T05:30",
+    "arrivalTime": "2024-06-06T13:40",
+    "durationMinutes": 490,
+    "price": 237,
+    "classType": "General",
+    "daysOfOperation": [
+      "FRI",
+      "TUE",
+      "MON"
+    ],
+    "availableSeats": 164
+  },
+  {
+    "trainNumber": "15014",
+    "trainName": "Chennai - Bangalore Shatabdi",
+    "source": "MAA",
+    "destination": "BLR",
+    "departureTime": "2024-06-01T02:15",
+    "arrivalTime": "2024-06-01T08:51",
+    "durationMinutes": 396,
+    "price": 202,
+    "classType": "General",
+    "daysOfOperation": [
+      "FRI",
+      "MON",
+      "WED",
+      "SAT",
+      "THU"
+    ],
+    "availableSeats": 33
+  },
+  {
+    "trainNumber": "12860",
+    "trainName": "Pune - Mumbai Garib Rath",
+    "source": "PNQ",
+    "destination": "BOM",
+    "departureTime": "2024-06-01T13:15",
+    "arrivalTime": "2024-06-01T17:14",
+    "durationMinutes": 239,
+    "price": 2262,
+    "classType": "AC",
+    "daysOfOperation": [
+      "THU",
+      "TUE",
+      "SAT",
+      "MON"
+    ],
+    "availableSeats": 292
+  },
+  {
+    "trainNumber": "12499",
+    "trainName": "Goa - Mumbai Vande Bharat",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-07T11:45",
+    "arrivalTime": "2024-06-07T21:06",
+    "durationMinutes": 561,
+    "price": 1835,
+    "classType": "AC",
+    "daysOfOperation": [
+      "TUE",
+      "THU",
+      "MON",
+      "WED",
+      "SAT",
+      "FRI"
+    ],
+    "availableSeats": 177
+  },
+  {
+    "trainNumber": "25360",
+    "trainName": "Goa - Mumbai Shatabdi",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-14T17:45",
+    "arrivalTime": "2024-06-15T04:16",
+    "durationMinutes": 631,
+    "price": 691,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "SAT",
+      "FRI",
+      "TUE"
+    ],
+    "availableSeats": 174
+  },
+  {
+    "trainNumber": "29173",
+    "trainName": "Delhi - Varanasi Garib Rath",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-06T14:00",
+    "arrivalTime": "2024-06-07T00:42",
+    "durationMinutes": 642,
+    "price": 420,
+    "classType": "General",
+    "daysOfOperation": [
+      "FRI",
+      "WED",
+      "THU",
+      "MON",
+      "TUE",
+      "SUN",
+      "SAT"
+    ],
+    "availableSeats": 165
+  },
+  {
+    "trainNumber": "18814",
+    "trainName": "Goa - Mumbai Mail",
+    "source": "GOA",
+    "destination": "BOM",
+    "departureTime": "2024-06-05T22:45",
+    "arrivalTime": "2024-06-06T10:29",
+    "durationMinutes": 704,
+    "price": 1829,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "TUE",
+      "FRI",
+      "SAT",
+      "THU",
+      "MON",
+      "SUN"
+    ],
+    "availableSeats": 278
+  },
+  {
+    "trainNumber": "21864",
+    "trainName": "Delhi - Varanasi Vande Bharat",
+    "source": "DEL",
+    "destination": "BSB",
+    "departureTime": "2024-06-05T12:45",
+    "arrivalTime": "2024-06-06T03:17",
+    "durationMinutes": 872,
+    "price": 1541,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "TUE",
+      "MON",
+      "WED",
+      "FRI",
+      "THU",
+      "SUN"
+    ],
+    "availableSeats": 297
+  },
+  {
+    "trainNumber": "11826",
+    "trainName": "Varanasi - Delhi Mail",
+    "source": "BSB",
+    "destination": "DEL",
+    "departureTime": "2024-06-14T16:30",
+    "arrivalTime": "2024-06-15T07:13",
+    "durationMinutes": 883,
+    "price": 1479,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+    ],
+    "availableSeats": 4
+  },
+  {
+    "trainNumber": "27820",
+    "trainName": "Pune - Mumbai Shatabdi",
+    "source": "PNQ",
+    "destination": "BOM",
+    "departureTime": "2024-06-01T15:00",
+    "arrivalTime": "2024-06-01T18:19",
+    "durationMinutes": 199,
+    "price": 861,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "SAT",
+      "WED",
+      "THU",
+      "SUN",
+      "FRI",
+      "TUE"
+    ],
+    "availableSeats": 258
+  },
+  {
+    "trainNumber": "20116",
+    "trainName": "Chennai - Bangalore Jan Shatabdi",
+    "source": "MAA",
+    "destination": "BLR",
+    "departureTime": "2024-06-13T16:30",
+    "arrivalTime": "2024-06-13T22:20",
+    "durationMinutes": 350,
+    "price": 1773,
+    "classType": "Sleeper",
+    "daysOfOperation": [
+      "WED",
+      "FRI",
+      "SAT"
+    ],
+    "availableSeats": 221
+  }
+]

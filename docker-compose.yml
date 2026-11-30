@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  # -----------------------------------------------------------------
+  # 1. PostgreSQL Database Service
+  # -----------------------------------------------------------------
+  db:
+    image: postgres:17-alpine
+    container_name: wanderwise-postgres
+    restart: always
+    environment:
+      POSTGRES_DB: travelplanner
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${SPRING_DATASOURCE_PASSWORD:-Khushi@2006}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d travelplanner"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # -----------------------------------------------------------------
+  # 2. Spring Boot 3 Backend API
+  # -----------------------------------------------------------------
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: wanderwise-backend
+    restart: always
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/travelplanner
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: ${SPRING_DATASOURCE_PASSWORD:-Khushi@2006}
+      AI_API_KEY: ${AI_API_KEY}
+      GEOAPIFY_API_KEY: ${GEOAPIFY_API_KEY}
+      AVIATIONSTACK_API_KEY: ${AVIATIONSTACK_API_KEY}
+      SERVER_PORT: 8080
+    ports:
+      - "8080:8080"
+
+  # -----------------------------------------------------------------
+  # 3. Vite + React Frontend
+  # -----------------------------------------------------------------
+  frontend:
+    build:
+      context: ./wanderwise-planner-main
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8080}
+    container_name: wanderwise-frontend
+    restart: always
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+
+volumes:
+  pgdata:

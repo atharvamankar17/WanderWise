@@ -1,0 +1,26 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build & target directories
+target/
+backend/target/
+node_modules/
+dist/
+dist-ssr/
+
+# IDE / Editor files
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+
+# Logs
+*.log
+backend/*.log
